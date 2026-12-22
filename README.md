@@ -2,7 +2,7 @@
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
-It is used to generate documentation for [bexio-api-python-timesheet](https://github.com/fungus75/bexio-api-python-timesheet). Please adjust within this repo only if you need to adjust the documentation. Here you can find the [documentation](https://fungus75.github.io/bexio-api-python-timesheet-docs/).
+It is used to generate documentation for [bexio-api-python-timesheet](https://github.com/fungus75/bexio-api-python-timesheet). Please adjust within this repo only if you need to adjust the documentation. Here you can find the generated [documentation](https://fungus75.github.io/bexio-api-python-timesheet-docs/).
 
 
 # Adjusting Documentation
